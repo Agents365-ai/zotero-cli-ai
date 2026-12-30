@@ -34,7 +34,7 @@
 
 /* global Zotero, ChromeUtils */
 
-const PLUGIN_VERSION = "0.4.0";
+const PLUGIN_VERSION = "0.4.2";
 
 // Map a Web-API group id to the desktop client's internal libraryID. The two
 // differ: the group id is what the Zotero Web API / `--library group:<id>`
